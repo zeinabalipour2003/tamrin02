@@ -1,7 +1,7 @@
 
 .banner{
-    background-color:gray;
-    color: azure;
+    background-color:rgb(168, 79, 120);
+    color: white;
     font-weight: bold;
     font-size: 1.5em;
     text-shadow: 2px 2px 4px black;
@@ -12,12 +12,12 @@
 .menu{
     display: flex;
     padding: 0.5em;
-    background-color: rgb(209, 205, 205);
+    background-color: rgb(247, 165, 203);
     gap: 0.3em;
     a{
         text-decoration: none;
         color: white;
-        background-color: gray;
+        background-color: rgb(168, 79, 120);
         border-radius: 0.2em;
         padding: 0.3em;
         min-width: 80px;
@@ -25,7 +25,7 @@
  
     }
     a:hover{
-        background-color: rgba(218, 206, 206, 0.363);
+        background-color: rgba(244, 197, 219, 0.905);
         color: black;
     }
     

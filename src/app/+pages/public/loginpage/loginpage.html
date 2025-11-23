@@ -14,11 +14,10 @@
     <div>
         <button [disabled]= "username==''||password==''" (click)="test()"> ورود</button>
     </div>
-   
+      @if (message!='') {
         <div class="message">
-             @if (message!='') {
             {{message}}
-             }
         </div>
+    }
     
 </section>
